@@ -1,5 +1,12 @@
 # Jurnal de modificări — QSO
 
+## 2.3.4 — 2026-11-29
+
+- Export ADIF/ADX: `PROGRAMVERSION` din antet este acum versiunea reală a aplicației (era fixat la 1.0.0).
+- Nou: după exportul ADIF, un avertisment arată câte QSO-uri nu au indicativ, bandă/frecvență, mod sau dată/oră valide (LoTW/TQSL, eQSL și Club Log le pot respinge); nimic nu se trimite în rețea, încărcarea rămâne manuală. Mesajul are cele 8 limbi (șase asistate de AI).
+- Corectat: constanta internă de dată a aplicației rămăsese 2026-11-20 și făcea să pice testul antetului `.fff.json`.
+- Teste: câmpurile standard ADIF 3.1 folosite de LoTW/eQSL/Club Log (`LOTW_QSL_SENT`, `EQSL_QSL_SENT`, `CLUBLOG_QSO_UPLOAD_STATUS`, `QSL_VIA`, `MY_DXCC`, `CQZ`/`ITUZ` ș.a.) se păstrează la import → export; verificarea `uploadCheck`.
+
 ## 2.3.3 — 2026-11-20
 
 - fff-kit 1.8.1: când `localStorage`/`sessionStorage` aruncă sau lipsesc (cookie-uri și date de site blocate, WebView fără stocare, `<iframe sandbox>`), kitul pune în loc o stocare în memorie, iar pagina pornește în loc să se oprească; datele nu se păstrează după închiderea paginii

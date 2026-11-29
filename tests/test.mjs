@@ -120,6 +120,15 @@ for(let i=0;i<3;i++){ const a=rt.recs[i], b=rt2[i]; const na=await p.evaluate(a=
 // fișier fără antet, câmpuri sub formă de lungimi în caractere (rezervă)
 { const r=await p.evaluate(()=>{ const F=window.__qso.Fmt; const a=F.parseAdi('<CALL:6>DL1ABC<QSO_DATE:8>20260101<TIME_ON:4>1200<EOR>'); const b=F.parseAdi('<CALL:6>DL1ABC<NAME:5>Țara!<EOR>'); return [a.records.length,a.records[0].CALL,b.records[0].NAME,b.charFallback]; });
   eq(r,[1,'DL1ABC','Țara!',1],'fără antet + rezervă lungime în caractere'); }
+// câmpuri standard ADIF 3.1 folosite de LoTW / eQSL / Club Log: se păstrează la import → export (fără pierderi)
+{ const std={LOTW_QSL_SENT:'Y',LOTW_QSLSDATE:'20260905',LOTW_QSL_RCVD:'Y',LOTW_QSLRDATE:'20260910',EQSL_QSL_SENT:'Y',EQSL_QSLSDATE:'20260905',EQSL_QSL_RCVD:'N',CLUBLOG_QSO_UPLOAD_STATUS:'Y',CLUBLOG_QSO_UPLOAD_DATE:'20260905',QSL_VIA:'B',MY_DXCC:'275',MY_CQ_ZONE:'20',MY_ITU_ZONE:'28',CQZ:'14',ITUZ:'28',DXCC:'230',APP_LOTW_RXQSO:'2026-09-05 10:11:12'};
+  const txt='<CALL:6>DL1ABC <QSO_DATE:8>20260901 <TIME_ON:6>183015 <BAND:3>20m <MODE:3>CW '+Object.entries(std).map(([k,v])=>F(k,v)).join(' ')+' <EOR>';
+  const r=await p.evaluate(t=>{ const Fm=window.__qso.Fmt; const o=Fm.toAdi(Fm.parseAdi(t).records.map(Fm.normalizeRec),{version:'9.9.9'}); return {o,b:Fm.parseAdi(o).records[0],h:Fm.parseAdi(o).header}; },txt);
+  for(const [k,v] of Object.entries(std)) eq(r.b[k],v,'câmp standard păstrat: '+k);
+  eq(r.h.PROGRAMVERSION,'9.9.9','PROGRAMVERSION = versiunea aplicației (opts.version)'); }
+// verificare înainte de încărcare manuală
+{ const r=await p.evaluate(()=>{ const Fm=window.__qso.Fmt; return [Fm.uploadCheck([{CALL:'DL1ABC',QSO_DATE:'20260901',TIME_ON:'1830',BAND:'20m',MODE:'CW'}]),Fm.uploadCheck([{CALL:'DL1ABC',QSO_DATE:'20260901',TIME_ON:'1830',FREQ:'14.02'},{QSO_DATE:'20261301',TIME_ON:'1830',BAND:'20m',MODE:'CW'}])]; });
+  eq(r[0].bad,0,'uploadCheck: înregistrare completă trece'); eq([r[1].total,r[1].bad,r[1].noMode,r[1].noCall,r[1].badDateTime],[2,2,1,1,1],'uploadCheck: lipsuri detectate'); }
 // ADX
 { const r=await p.evaluate(adiText=>{ const F=window.__qso.Fmt; const recs=F.parseAdi(adiText).records.map(F.normalizeRec); const x=F.toAdx(recs); const back=F.parseAdx(x).records.map(F.normalizeRec); return {x:x.slice(0,60),a:recs,b:back}; },adi);
   eq(r.b,r.a,'round-trip ADX'); ok(/^<\?xml/.test(r.x),'ADX are declarație XML'); }
