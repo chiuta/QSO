@@ -62,7 +62,7 @@ The interface is available in Romanian (default), English, French, Italian, Span
 
 ## License
 
-MIT — see the `LICENSE` file at the root of the repository.
+Apache-2.0 — see the `LICENSE` file at the root of the repository.
 
 ## Uploading to LoTW / eQSL / Club Log and the DXCC table (status on 2026-10-27)
 

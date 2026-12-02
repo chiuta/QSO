@@ -60,7 +60,7 @@ L'interface est disponible en roumain (par défaut), anglais, français, italien
 
 ## Licence
 
-MIT — voir le fichier `LICENSE` à la racine du dépôt.
+Apache-2.0 — voir le fichier `LICENSE` à la racine du dépôt.
 
 ## Historique
 

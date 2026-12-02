@@ -63,7 +63,7 @@ Interfața este disponibilă în română (implicit), engleză, franceză, itali
 
 ## Licență
 
-MIT — vezi fișierul `LICENSE` din rădăcina depozitului.
+Apache-2.0 — vezi fișierul `LICENSE` din rădăcina depozitului.
 
 ## Încărcare către LoTW / eQSL / Club Log și tabel DXCC (stare la 2026-10-27)
 

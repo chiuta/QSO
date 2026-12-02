@@ -60,7 +60,7 @@ A felület elérhető románul (alapértelmezett), angolul, franciául, olaszul,
 
 ## Licenc
 
-MIT — lásd a tároló gyökerében lévő `LICENSE` fájlt.
+Apache-2.0 — lásd a tároló gyökerében lévő `LICENSE` fájlt.
 
 ## Előzmények
 

@@ -60,7 +60,7 @@ Die Oberfläche ist auf Rumänisch (Standard), Englisch, Französisch, Italienis
 
 ## Lizenz
 
-MIT — siehe Datei `LICENSE` im Stammverzeichnis des Repositorys.
+Apache-2.0 — siehe Datei `LICENSE` im Stammverzeichnis des Repositorys.
 
 ## Verlauf
 

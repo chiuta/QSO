@@ -60,7 +60,7 @@ La interfaz está disponible en rumano (predeterminado), inglés, francés, ital
 
 ## Licencia
 
-MIT — consulta el archivo `LICENSE` en la raíz del repositorio.
+Apache-2.0 — consulta el archivo `LICENSE` en la raíz del repositorio.
 
 ## Historial
 
