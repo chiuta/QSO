@@ -217,6 +217,12 @@ await p.setInputFiles('#impFile',fadi); await p.waitForTimeout(300); ok(/0 adău
 const [d1]=await Promise.all([p.waitForEvent('download'),p.click('#exAdi')]); const exported=fs.readFileSync(await d1.path(),'utf8');
 ok(/MYSTERY_FIELD/.test(exported)&&/APP_QSO_NOTE/.test(exported),'export păstrează câmpurile necunoscute/APP_');
 const back=await p.evaluate(o=>window.__qso.Fmt.parseAdi(o).records.length,exported); eq(back,3,'export reimportabil (3)');
+// [improve-2026-12] fișier gol respins; domeniul de export «QSL trimis, neprimit»
+{ const p3=await newPage(); await p3.click('#tb-io'); await p3.setInputFiles('#impFile',fadi); await p3.waitForTimeout(300);
+  const fe=path.join(tmp,'empty.adi'); fs.writeFileSync(fe,''); await p3.setInputFiles('#impFile',fe); await p3.waitForTimeout(200);
+  ok(/gol/.test(await p3.$eval('#impMsg',e=>e.textContent)),'fișier gol: mesaj dedicat');
+  const n=await p3.evaluate(()=>{ const q=window.__qso; const S=q.APP.S; S.records.forEach((r,i)=>{ r.QSL_SENT='Y'; r.QSL_RCVD=i===0?'Y':''; }); document.getElementById('exScope').value='qslpend'; return q.exportSet().length; });
+  eq(n,2,'export QSL trimis-neprimit: exclude confirmatele'); await p3.__ctx.close(); }
 // import în sesiune nouă din fișierul exportat → identic
 const p2=await newPage(); await p2.click('#tb-io'); const fex=path.join(tmp,'ex.adi'); fs.writeFileSync(fex,exported); await p2.setInputFiles('#impFile',fex); await p2.waitForTimeout(300);
 const a1=await p.evaluate(()=>window.__qso.APP.S.records.map(r=>{const o={...r}; delete o._id; return Object.fromEntries(Object.entries(o).sort());}));

@@ -1,5 +1,11 @@
 # Jurnal de modificări — QSO
 
+## Neversionat — 2026-12-13
+
+- Import: fișierele goale și cele peste 50 MB sunt respinse cu mesaj clar (în toate cele 8 limbi)
+- Export: domeniu nou „Doar QSL trimis, încă neprimit” (lista pentru urmărirea cartelelor)
+- Teste: fișier gol și noul domeniu de export
+
 ## 2.3.5 — 2026-12-13
 
 - Securitate: copia de siguranță (.fff.json) și datele din stocare se validează la încărcare (identificatorul înregistrării ajungea neescapat în tabel; o copie stricată putea bloca pornirea); importul ADIF cu lungimi greșite nu mai îngheață pagina.
