@@ -2,8 +2,8 @@
   "schema": 1,
   "slug": "qso",
   "name": "QSO — jurnal radioamator",
-  "version": "2.3.5",
-  "updated": "2026-12-13",
+  "version": "2.4.0",
+  "updated": "2026-12-26",
   "description": "QSO: jurnal de stație radioamator offline, neoficial: import/export ADIF 3.1, locatori Maidenhead, distanțe, statistici, Cabrillo. Fără cont, fără telemetrie.",
   "egress": [],
   "permissions": [
@@ -15,8 +15,8 @@
     "BroadcastChannel"
   ],
   "storageKeys": [],
-  "sizeBytes": 867669,
-  "sha256": "3ed3aa6ee18e171be17ca7e5b650dd7ed53663c9be60622cb9fc256c3da71aa9",
+  "sizeBytes": 874670,
+  "sha256": "9a2b10c238d8e70cd871b6f29e90ff0960af63518679fb4384d3d581bec487aa",
   "csp": {
     "present": true,
     "directives": {

@@ -1,5 +1,10 @@
 # Jurnal de modificări — QSO
 
+## 2.4.0 — 2026-12-26
+
+- Actualizare automată v2: bara „Este disponibilă o versiune nouă” apare în cele 8 limbi ale interfeței, versiunea nouă se caută la deschidere și la revenirea în filă, iar orice republicare a paginii (nu doar schimbarea numărului de versiune) e detectată; pagina se reîncarcă doar după „Actualizează”.
+- fff-kit 1.8.3 (sursa din hub, reinjectată): modulul quality — dialogul „Calitate și securitate” se deschide și la #/calitate, fără să încurce routerul aplicației; modulul bundle — copiile de siguranță salvate sub un slug cu majuscule (18–23 decembrie 2026) sunt recunoscute și aduse la slugul curent, fără suprascriere; modulul history — istoricul (instantaneele) salvat sub un slug cu majuscule (18–23 decembrie 2026) e copiat în baza curentă, fără suprascriere.
+
 ## 2.3.5 — 2026-12-13
 
 - Securitate: copia de siguranță (.fff.json) și datele din stocare se validează la încărcare (identificatorul înregistrării ajungea neescapat în tabel; o copie stricată putea bloca pornirea); importul ADIF cu lungimi greșite nu mai îngheață pagina.
