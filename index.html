@@ -8313,7 +8313,7 @@ dialog.fff-p2p .fff-p2p-warn{background:#3b2f0e;color:#ffe9b0;border-color:#d9a4
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="application-version" content="2.4.1">
 <meta name="last-updated" content="2026-12-27">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-Xfi2lWpNsue3ofcSa6nKIqNj6Ud5N0Nl6+HJdsYSgNY=' 'sha256-QrjB1MbPYLmnffTbp57xa6SwKTdVSUGUyaLDtOnyJ+k=' 'sha256-2NeMjs9JZpQV5vypSp7x+Th0eYm2iaYrdV3HlO8RCDE=' 'sha256-MTZjqdVUjV1hsF+JhmCtgeDHYfAsTrG21UtziozQcuk=' 'sha256-eBEF6Xo6xM/aESnhnIxrAM9i2TIx4bIdAdy1AhU3yJA=' 'sha256-L5eN849dutHaG4ZGn2k+vMQxDjxxZp4kYaRCd1RDe0I=' 'sha256-XoD/dAKvZqwB5nnjYWk6YKck4sFh+1Y4/fy3hnSRAiA=' 'sha256-YO40Pa9U54kBXfBS8s7ySLVhwIuT7JC9cMSApha5DIk=' 'sha256-IImKLj9eBW9PBdPgJ6IRpASJeKDAEChN/vS6QuLz2HA=' 'sha256-m8jGxmQ2fJg+a38/7ALPwpBlEQdFBnKZjhsqlvTtnb8=' 'sha256-ZNsvdGRObLcnVIGzWJI4LGBdBnx0uiHcD/yt+URNyD0=' 'sha256-oYISwcu9ke0o6TuUMNjPJxQw8w6LC6/kQwqsZ5NKdh0='; style-src 'unsafe-inline'; img-src 'self' data: blob:; media-src data: blob:; font-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'; object-src 'none'; worker-src 'self' blob:; manifest-src 'self'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-Xfi2lWpNsue3ofcSa6nKIqNj6Ud5N0Nl6+HJdsYSgNY=' 'sha256-QrjB1MbPYLmnffTbp57xa6SwKTdVSUGUyaLDtOnyJ+k=' 'sha256-2NeMjs9JZpQV5vypSp7x+Th0eYm2iaYrdV3HlO8RCDE=' 'sha256-MTZjqdVUjV1hsF+JhmCtgeDHYfAsTrG21UtziozQcuk=' 'sha256-eBEF6Xo6xM/aESnhnIxrAM9i2TIx4bIdAdy1AhU3yJA=' 'sha256-L5eN849dutHaG4ZGn2k+vMQxDjxxZp4kYaRCd1RDe0I=' 'sha256-XoD/dAKvZqwB5nnjYWk6YKck4sFh+1Y4/fy3hnSRAiA=' 'sha256-YO40Pa9U54kBXfBS8s7ySLVhwIuT7JC9cMSApha5DIk=' 'sha256-FyuwjiJeUL1QLTnm8o0zaSgvRbISNLgpidExmzL7bKM=' 'sha256-m8jGxmQ2fJg+a38/7ALPwpBlEQdFBnKZjhsqlvTtnb8=' 'sha256-ZNsvdGRObLcnVIGzWJI4LGBdBnx0uiHcD/yt+URNyD0=' 'sha256-oYISwcu9ke0o6TuUMNjPJxQw8w6LC6/kQwqsZ5NKdh0='; style-src 'unsafe-inline'; img-src 'self' data: blob:; media-src data: blob:; font-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'; object-src 'none'; worker-src 'self' blob:; manifest-src 'self'; upgrade-insecure-requests">
 <meta name="description" content="QSO: jurnal de stație radioamator offline, neoficial: import/export ADIF 3.1, locatori Maidenhead, distanțe, statistici, Cabrillo. Fără cont, fără telemetrie.">
 <link rel="canonical" href="https://qso.chiuta.ro/">
 <meta property="og:type" content="website">
@@ -8865,7 +8865,7 @@ const BANDS = [
  ['2190m',0.1357,0.1378],['630m',0.472,0.479],['560m',0.501,0.504],['160m',1.8,2.0],['80m',3.5,4.0],['60m',5.06,5.45],
  ['40m',7.0,7.3],['30m',10.1,10.15],['20m',14.0,14.35],['17m',18.068,18.168],['15m',21.0,21.45],['12m',24.89,24.99],
  ['10m',28.0,29.7],['8m',40,45],['6m',50,54],['5m',54.000001,69.9],['4m',70,71],['2m',144,148],['1.25m',222,225],
- ['70cm',420,450],['33cm',902,928],['23cm',1240,1300],['13cm',2300,2450],['9cm',3300,3500],['6cm',5650,5925],['3cm',10000,10500]
+ ['70cm',420,450],['33cm',902,928],['23cm',1240,1300],['13cm',2300,2450],['9cm',3300,3500],['6cm',5650,5925],['3cm',10000,10500],['1.25cm',24000,24250],['6mm',47000,47200],['4mm',75500,81000],['2.5mm',119980,123000],['2mm',134000,149000],['1mm',241000,250000],['submm',300000,7500000]
 ].map(([n,lo,hi])=>({name:n,lo,hi}));
 const BAND_NAMES = BANDS.map(b=>b.name);
 const BAND_LABEL = {'2190m':'2200 m (2190m)','630m':'630 m','560m':'560 m'};
@@ -8873,7 +8873,7 @@ function bandFromFreq(mhz){
   const f=parseFloat(mhz); if(!(f>0)) return '';
   const b=BANDS.find(b=>f>=b.lo&&f<=b.hi); return b?b.name:'';
 }
-const BAND_DEFAULT_FREQ = {'2190m':0.137,'630m':0.4755,'560m':0.5025,'160m':1.84,'80m':3.6,'60m':5.3515,'40m':7.1,'30m':10.12,'20m':14.2,'17m':18.1,'15m':21.2,'12m':24.94,'10m':28.4,'8m':40.68,'6m':50.2,'5m':56,'4m':70.2,'2m':145.5,'1.25m':223.5,'70cm':433.5,'33cm':910,'23cm':1296.2,'13cm':2320,'9cm':3400,'6cm':5760,'3cm':10368};
+const BAND_DEFAULT_FREQ = {'2190m':0.137,'630m':0.4755,'560m':0.5025,'160m':1.84,'80m':3.6,'60m':5.3515,'40m':7.1,'30m':10.12,'20m':14.2,'17m':18.1,'15m':21.2,'12m':24.94,'10m':28.4,'8m':40.68,'6m':50.2,'5m':56,'4m':70.2,'2m':145.5,'1.25m':223.5,'70cm':433.5,'33cm':910,'23cm':1296.2,'13cm':2320,'9cm':3400,'6cm':5760,'3cm':10368,'1.25cm':24048,'6mm':47088,'4mm':76032,'2.5mm':122250,'2mm':134928,'1mm':241920,'submm':322000};
 
 /* ---- Moduri ---- */
 const MODES = {
@@ -8999,6 +8999,7 @@ function normalizeRec(r){
   if(!o.BAND&&o.FREQ){ const b=Lib.bandFromFreq(o.FREQ); if(b) o.BAND=b; }
   if(o.MODE) o.MODE=o.MODE.toUpperCase();
   if(o.SUBMODE) o.SUBMODE=o.SUBMODE.toUpperCase();
+  ['QSL_SENT','QSL_RCVD'].forEach(k=>{ if(o[k]) o[k]=o[k].toUpperCase(); });
   if(o.GRIDSQUARE&&Lib.gridValid(o.GRIDSQUARE)) o.GRIDSQUARE=Lib.normGrid(o.GRIDSQUARE);
   if(o.MY_GRIDSQUARE&&Lib.gridValid(o.MY_GRIDSQUARE)) o.MY_GRIDSQUARE=Lib.normGrid(o.MY_GRIDSQUARE);
   return o;
@@ -9678,6 +9679,9 @@ function curProfile(){ return S.profiles.find(p=>p.id===S.profile)||S.profiles[0
 function serialize(){ return JSON.stringify({v:1,records:S.records,nextId:S.nextId,profiles:S.profiles,profile:S.profile,settings:S.settings,contest:S.contest}); }
 function persistNow(){ clearTimeout(saveTimer); saveTimer=null; const ok=lsSet(KEY,serialize()); if(!ok&&!memOnly){ memOnly=true; toast(t('storeFail')); } }
 function persist(){ if(saveTimer) return; saveTimer=setTimeout(persistNow,250); }
+function flush(){ if(saveTimer) persistNow(); }
+function reload(raw){ const field=S.settings.field; try{ loadFrom(JSON.parse(raw)); }catch(e){ return false; }
+  S.settings.field=field; clearTimeout(saveTimer); saveTimer=null; hist.undo.length=0; hist.redo.length=0; return true; }
 function load(){
   let raw=lsGet(KEY);
   if(raw){ try{ loadFrom(JSON.parse(raw)); }catch(e){} }
@@ -9720,11 +9724,14 @@ function confirmDlg(msg,yesLabel){
 }
 
 /* ---- Formular ---- */
-const QSL_OPTS=['','Y','N','R','Q','I'];
+const QSL_OPTS=['','Y','N','R','Q','I','V'];
+/* valoare din înregistrare care nu e în listă: opțiune temporară, ca editarea să nu o piardă */
+function setSel(sel,v){ v=v||''; if(![...sel.options].some(o=>o.value===v)){ const o=opt(v,v||'—'); o.dataset.extra='1'; sel.appendChild(o); } sel.value=v; }
+function dropExtra(id,def){ const sel=$(id); const was=sel.selectedOptions[0]&&sel.selectedOptions[0].dataset.extra; sel.querySelectorAll('[data-extra]').forEach(o=>o.remove()); if(was) sel.value=def; }
 const touched={rsts:false,rstr:false,band:false};
 let editId=null, liveTimer=null;
 function opt(v,l){ const o=document.createElement('option'); o.value=v; o.textContent=l; return o; }
-function fillSel(sel,items,keep){ const cur=sel.value; sel.textContent=''; items.forEach(([v,l])=>sel.appendChild(opt(v,l))); if(keep&&[...sel.options].some(o=>o.value===cur)) sel.value=cur; }
+function fillSel(sel,items,keep){ const cur=sel.value, x=sel.selectedOptions&&sel.selectedOptions[0], extra=x&&x.dataset.extra; sel.textContent=''; items.forEach(([v,l])=>sel.appendChild(opt(v,l))); if(keep&&[...sel.options].some(o=>o.value===cur)) sel.value=cur; else if(keep&&extra) setSel(sel,cur); }
 function initSelects(){
   fillSel($('f_band'),[['','— '+t('auto')+' —']].concat(Lib.BAND_NAMES.map(b=>[b,b])),true);
   fillSel($('f_mode'),Lib.MODE_NAMES.map(m=>[m,m]),true);
@@ -9871,6 +9878,8 @@ function resetForm(keepSticky){
   $('f_qsls').value=''; $('f_qslr').value='';
   touched.rsts=touched.rstr=false; setDefaultRst();
   $('callHint').textContent=''; $('gridHint').textContent=''; $('f_grid').placeholder='';
+  const xm=$('f_mode').selectedOptions[0]; const hadX=xm&&xm.dataset.extra;
+  dropExtra('f_band',''); dropExtra('f_mode','SSB'); dropExtra('f_qsls',''); dropExtra('f_qslr',''); if(hadX) fillSubmodes(); else dropExtra('f_submode','');
   const p=curProfile(); if(!keepSticky||!keep.pwr) $('f_pwr').value=p&&p.pwr||''; 
   $('f_stx').value=nextSerial();
   editId=null; $('formTitle').textContent=t('newQso'); $('cancelEditBtn').hidden=true; $('f_live').checked=true; updateLive();
@@ -9879,11 +9888,12 @@ function loadIntoForm(r){
   editId=r._id; $('formTitle').textContent=t('editQso')+' #'+r._id; $('cancelEditBtn').hidden=false;
   $('f_live').checked=false;
   $('f_call').value=r.CALL||''; $('f_date').value=r.QSO_DATE?Lib.isoDate(r.QSO_DATE):''; $('f_time').value=r.TIME_ON?Lib.isoTime(r.TIME_ON.padEnd(6,'0')):'';
-  $('f_freq').value=r.FREQ||''; $('f_band').value=r.BAND||''; $('f_mode').value=Lib.MODE_NAMES.includes(r.MODE)?r.MODE:$('f_mode').value; fillSubmodes(); $('f_submode').value=r.SUBMODE||'';
+  $('f_freq').value=r.FREQ||''; setSel($('f_band'),r.BAND); setSel($('f_mode'),r.MODE); fillSubmodes(); setSel($('f_submode'),r.SUBMODE);
   $('f_rsts').value=r.RST_SENT||''; $('f_rstr').value=r.RST_RCVD||''; touched.rsts=touched.rstr=true;
   $('f_pwr').value=r.TX_PWR||''; $('f_grid').value=r.GRIDSQUARE||''; $('f_name').value=r.NAME||''; $('f_qth').value=r.QTH||''; $('f_comment').value=r.COMMENT||'';
-  $('f_qsls').value=r.QSL_SENT||''; $('f_qslr').value=r.QSL_RCVD||'';
+  setSel($('f_qsls'),r.QSL_SENT); setSel($('f_qslr'),r.QSL_RCVD);
   $('f_stx').value=r.STX||''; $('f_srx').value=r.SRX||''; $('f_stxs').value=r.STX_STRING||''; $('f_srxs').value=r.SRX_STRING||'';
+  if(r.STX||r.SRX||r.STX_STRING||r.SRX_STRING) $('contestBox').open=true;
   updateCallHint(); window.scrollTo({top:0}); $('f_call').focus();
 }
 function saveQso(){
@@ -9892,10 +9902,14 @@ function saveQso(){
   const f=readForm();
   if(editId!==null){
     const old=S.records.find(r=>r._id===editId); if(!old){ resetForm(); return false; }
+    // stația, operatorul, locatorul propriu și concursul rămân cele din înregistrare
+    ['STATION_CALLSIGN','OPERATOR','MY_GRIDSQUARE','CONTEST_ID'].forEach(k=>delete f[k]);
+    // schimburile de concurs se citesc din formular și cu modul concurs oprit
+    [['STX','f_stx'],['SRX','f_srx'],['STX_STRING','f_stxs'],['SRX_STRING','f_srxs']].forEach(([k,id])=>{ const v=$(id).value.trim(); if(v) f[k]=v; else delete f[k]; });
     const nr=Object.assign({},old,f,{_id:editId});
+    ['BAND','MODE'].forEach(k=>{ if(!f[k]) delete nr[k]; });
     // câmpuri șterse în formular se elimină
     ['FREQ','SUBMODE','RST_SENT','RST_RCVD','TX_PWR','GRIDSQUARE','NAME','QTH','COMMENT','QSL_SENT','QSL_RCVD','STX','SRX','STX_STRING','SRX_STRING'].forEach(k=>{ if(f[k]===undefined) delete nr[k]; });
-    if(!f.CONTEST_ID&&!S.contest.on) { /* păstrează contestul existent */ }
     commit(S.records.map(r=>r._id===editId?nr:r)); toast(t('saved')+' '+nr.CALL);
     resetForm(true);
   } else {
@@ -9978,8 +9992,8 @@ function renderRow(r,idx,ds){
     COLS.forEach(([k])=>{
       if(!EDIT_FIELDS.includes(k)){ h+='<td>'+esc(cellText(r,k))+'</td>'; return; }
       const v=k==='QSO_DATE'?(r.QSO_DATE||''):k==='TIME_ON'?(r.TIME_ON||''):(r[k]||'');
-      if(k==='BAND') h+='<td><select data-f="BAND" aria-label="'+esc(t('band'))+'">'+['',...Lib.BAND_NAMES].map(b=>'<option'+(b===v?' selected':'')+'>'+esc(b)+'</option>').join('')+'</select></td>';
-      else if(k==='MODE') h+='<td><select data-f="MODE" aria-label="'+esc(t('mode'))+'">'+Lib.MODE_NAMES.map(b=>'<option'+(b===v?' selected':'')+'>'+esc(b)+'</option>').join('')+'</select></td>';
+      if(k==='BAND') h+='<td><select data-f="BAND" aria-label="'+esc(t('band'))+'">'+[...new Set(['',v,...Lib.BAND_NAMES])].map(b=>'<option'+(b===v?' selected':'')+'>'+esc(b)+'</option>').join('')+'</select></td>';
+      else if(k==='MODE') h+='<td><select data-f="MODE" aria-label="'+esc(t('mode'))+'">'+[...new Set([v,...Lib.MODE_NAMES])].map(b=>'<option'+(b===v?' selected':'')+'>'+esc(b)+'</option>').join('')+'</select></td>';
       else h+='<td><input data-f="'+k+'" value="'+esc(v)+'" aria-label="'+esc(t(COLS.find(c=>c[0]===k)[1]))+'"'+(k==='QSO_DATE'?' size="9" maxlength="8"':k==='TIME_ON'?' size="7" maxlength="6"':'')+'></td>';
     });
     h+='<td><button class="btn small primary" type="button" data-act="rowsave">'+esc(t('save'))+'</button> <button class="btn small" type="button" data-act="rowcancel">'+esc(t('cancel'))+'</button></td>';
@@ -10055,7 +10069,7 @@ function showDetail(r){
 }
 return {H,t,$,esc,S,hist,Lib,lsGet,lsSet,lsDel,KEY,KEY_LANG,KEY_THEME,LANGS,LANG_NAMES,get lang(){return lang;},set lang(v){lang=v;},applyI18n,load,loadFrom,persist,persistNow,serialize,commit,undo,redo,toast,confirmDlg,
  initSelects,fillSubmodes,setDefaultRst,tickClock,updateLive,setNow,stationBadge,readForm,validateForm,updateCallHint,updateGridHint,updateFreqBand,resetForm,loadIntoForm,saveQso,touched,
- renderAll,renderScore,contestScore,normScore,renderTable,filtered,sorted,rowSave,deleteIds,showDetail,curProfile,newProfile,kmOf,myGridFor,dupeSet,fillSel,
+ flush,reload,renderAll,renderScore,contestScore,normScore,renderTable,filtered,sorted,rowSave,deleteIds,showDetail,curProfile,newProfile,kmOf,myGridFor,dupeSet,fillSel,
  get editId(){return editId;},set editId(v){editId=v;},selected,
  get sortKey(){return sortKey;},set sortKey(v){sortKey=v;},get sortDir(){return sortDir;},set sortDir(v){sortDir=v;},get page(){return page;},set page(v){page=v;},
  get rowEdit(){return rowEdit;},set rowEdit(v){rowEdit=v;},VERSION,UPDATED,nextSerial,get memOnly(){return memOnly;}};
@@ -10280,10 +10294,10 @@ function showTab(name,focus){
   if(name==='station') renderStationPanel();
   if(name==='log') APP.renderTable();
 }
-function setField(on){
+function setField(on,boot){
   S.settings.field=!!on; document.body.classList.toggle('field',!!on); $('fieldBtn').setAttribute('aria-pressed',on?'true':'false');
   document.querySelector('#tab-log .card:not(.qsoform)').classList.toggle('hide-field',!!on);
-  $('recentCard').hidden=!on; if(on){ showTab('log'); renderRecent(); $('f_call').focus(); } APP.persist();
+  $('recentCard').hidden=!on; if(on){ showTab('log'); renderRecent(); $('f_call').focus(); } if(!boot) APP.persist();
 }
 function renderRecent(){
   const last=S.records.slice(-5).reverse();
@@ -10313,7 +10327,7 @@ function init(){
   APP.resetForm(false); $('f_stx').value=APP.nextSerial();
   APP.setDefaultRst();
   const d0=new Date(); $('s_date').value=d0.toISOString().slice(0,10);
-  setField(!!S.settings.field && false); // câmpul nu se reia automat
+  setField(false,true); // câmpul nu se reia automat
   // tema
   function setThemeLabel(){ $('themeBtn').textContent=t('theme')+': '+(document.documentElement.dataset.theme==='light'?t('light'):t('dark')); }
   $('themeBtn').addEventListener('click',()=>{ const n=document.documentElement.dataset.theme==='light'?'dark':'light'; document.documentElement.dataset.theme=n; APP.lsSet(APP.KEY_THEME,n); setThemeLabel(); });
@@ -10415,8 +10429,11 @@ function init(){
     if(h) e.preventDefault();
   });
   function redoK(){ APP.redo(); }
-  window.addEventListener('beforeunload',e=>{ if(S.settings.guard||document.body.classList.contains('field')||$('f_call').value.trim()!==''){ e.preventDefault(); e.returnValue=''; } APP.persistNow(); });
-  window.addEventListener('pagehide',()=>APP.persistNow());
+  window.addEventListener('beforeunload',e=>{ if(S.settings.guard||document.body.classList.contains('field')||$('f_call').value.trim()!==''){ e.preventDefault(); e.returnValue=''; } APP.flush(); });
+  window.addEventListener('pagehide',()=>APP.flush());
+  // altă filă a scris jurnalul: se reîncarcă, ca să nu fie suprascris cu starea veche
+  window.addEventListener('storage',e=>{ if(e.key!==APP.KEY||e.newValue===null||!APP.reload(e.newValue)) return;
+    $('c_on').checked=!!S.contest.on; $('c_id').value=S.contest.id||''; scSync(); if($('cancelEditBtn').hidden) $('f_stx').value=APP.nextSerial(); APP.renderAll(); renderRecent(); });
   // ceas
   APP.tickClock(); setInterval(APP.tickClock,1000);
   APP.renderAll(); calcPfx();
